@@ -323,6 +323,7 @@ type VM struct {
 	UUID                     string             `sql:""`
 	InstanceUUID             string             `sql:""`
 	Firmware                 string             `sql:""`
+	Annotation               string             `sql:""`
 	PowerState               string             `sql:""`
 	ConnectionState          string             `sql:""`
 	CpuAffinity              []int32            `sql:""`

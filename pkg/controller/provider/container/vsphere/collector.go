@@ -127,6 +127,7 @@ const (
 	fUUID                     = "config.uuid"
 	fInstanceUUID             = "config.instanceUuid"
 	fFirmware                 = "config.firmware"
+	fAnnotation               = "config.annotation"
 	fFtInfo                   = "config.ftInfo"
 	fBootOptions              = "config.bootOptions"
 	fCpuAffinity              = "config.cpuAffinity"
@@ -1075,6 +1076,7 @@ func (r *Collector) vmPathSet() []string {
 		fUUID,
 		fInstanceUUID,
 		fFirmware,
+		fAnnotation,
 		fFtInfo,
 		fCpuAffinity,
 		fBootOptions,
